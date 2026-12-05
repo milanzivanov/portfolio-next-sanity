@@ -1,0 +1,37 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@plugin",
+      "description": "Register a Tailwind CSS v4 JavaScript plugin."
+    },
+    {
+      "name": "@theme",
+      "description": "Define Tailwind CSS v4 theme design tokens."
+    },
+    {
+      "name": "@utility",
+      "description": "Register a custom Tailwind CSS v4 utility."
+    },
+    {
+      "name": "@custom-variant",
+      "description": "Register a custom Tailwind CSS v4 variant."
+    },
+    {
+      "name": "@variant",
+      "description": "Apply a Tailwind CSS v4 variant inside CSS."
+    },
+    {
+      "name": "@source",
+      "description": "Specify an explicit source path for Tailwind CSS v4 class detection."
+    },
+    {
+      "name": "@reference",
+      "description": "Import theme variables, custom utilities, and variants for reference without duplicating CSS."
+    },
+    {
+      "name": "@apply",
+      "description": "Inline Tailwind CSS utility classes into a CSS rule."
+    }
+  ]
+}
