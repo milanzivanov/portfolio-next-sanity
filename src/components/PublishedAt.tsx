@@ -7,7 +7,7 @@ type PublishedAtProps = {
 
 export function PublishedAt({ publishedAt }: PublishedAtProps) {
   return publishedAt ? (
-    <p className="label-mono text-black/40 dark:text-white/40">
+    <p className="label-mono text-black/65 dark:text-white/65">
       {dayjs(publishedAt).format("D MMMM YYYY")}
     </p>
   ) : null;

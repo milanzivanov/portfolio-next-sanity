@@ -8,7 +8,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className="scroll-smooth"
+      className="motion-safe:scroll-smooth"
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
@@ -16,7 +16,11 @@ export default function RootLayout({
         <script
           dangerouslySetInnerHTML={{
             __html: `
-            if (localStorage.theme === 'dark') {
+            if (
+              localStorage.theme === 'dark' ||
+              (!('theme' in localStorage) &&
+                window.matchMedia('(prefers-color-scheme: dark)').matches)
+            ) {
               document.documentElement.classList.add('dark');
             }
           `

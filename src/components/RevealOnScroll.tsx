@@ -35,9 +35,9 @@ export default function RevealOnScroll({
   return (
     <div
       ref={ref}
-      style={{ transitionDelay: `${delay}ms` }}
-      className={`transform transition-all duration-700 will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-        visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"
+      style={{ transitionDelay: visible ? `${delay}ms` : "0ms" }}
+      className={`transition-[opacity,transform] duration-300 ease-out motion-reduce:transition-none motion-reduce:delay-0 motion-reduce:opacity-100 motion-reduce:translate-y-0 ${
+        visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
       }`}
     >
       {children}

@@ -1,16 +1,7 @@
 "use client";
 
 import { PropsWithChildren } from "react";
-import { motion } from "framer-motion";
-import { Poppins } from "next/font/google";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  display: "swap",
-  adjustFontFallback: false,
-  preload: true
-});
+import { motion, useReducedMotion } from "framer-motion";
 
 type TitleProps = PropsWithChildren<{
   size?: "sm" | "md" | "lg" | "xl";
@@ -38,12 +29,14 @@ export function Title({
   text = "capitalize",
   bold = "bold"
 }: TitleProps) {
+  const prefersReducedMotion = useReducedMotion();
+
   return (
     <motion.h1
-      initial={{ opacity: 0, x: -40 }}
+      initial={prefersReducedMotion ? false : { opacity: 0, x: -24 }}
       animate={{ opacity: 1, x: 0 }}
-      transition={{ duration: 0.6 }}
-      className={`${poppins.className} ${sizeClasses[size]} ${text} ${boldClasses[bold]} tracking-heading text-black dark:text-white`}
+      transition={{ duration: prefersReducedMotion ? 0 : 0.35 }}
+      className={`font-display ${sizeClasses[size]} ${text} ${boldClasses[bold]} tracking-heading text-black dark:text-white`}
     >
       {children}
     </motion.h1>

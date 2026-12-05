@@ -13,7 +13,7 @@ export function DisableDraftMode() {
   return (
     <a
       href="/api/draft-mode/disable"
-      className="rounded-full fixed bottom-4 left-4 bg-gray-50 px-4 py-2"
+      className="fixed bottom-4 left-4 z-50 rounded-full bg-white text-black border border-black/15 shadow-sm px-4 py-2 text-sm font-medium hover:opacity-85 transition-opacity duration-200 focus-dashed"
     >
       Disable Draft Mode
     </a>
