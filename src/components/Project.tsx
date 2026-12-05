@@ -15,7 +15,7 @@ export function Project(props: NonNullable<PROJECT_QUERYResult>) {
     props;
 
   return (
-    <article className="bg-slate-200 dark:bg-white/5 border border-black/8 dark:border-white/10 rounded-3xl p-5 md:p-10">
+    <article className="bg-white dark:bg-white/5 border border-black/8 dark:border-white/10 rounded-3xl p-5 md:p-10">
       <header className="flex flex-col gap-4 items-start mb-8">
         <div className="flex flex-wrap gap-2">
           <Categories categories={categories} />
@@ -45,7 +45,7 @@ export function Project(props: NonNullable<PROJECT_QUERYResult>) {
               src={urlFor(mainImage).width(800).height(500).url()}
               width={800}
               height={500}
-              alt={title || "no alt provided"}
+              alt={mainImage.alt || title || ""}
               className="rounded-2xl w-full h-auto"
             />
           </figure>

@@ -45,5 +45,7 @@ export function SkillIcon({ icon }: { icon?: Skill["icon"] | null }) {
   if (!icon) return null;
 
   const Icon = icons[icon];
+  if (!Icon) return null;
+
   return <Icon className="h-3.5 w-3.5" aria-hidden="true" />;
 }

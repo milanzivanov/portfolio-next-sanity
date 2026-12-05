@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "project": {
+    "name": "portfolio-next-sanity",
+    "productType": null,
+    "stack": [
+      "nextjs",
+      "react",
+      "tailwind-v4"
+    ]
+  },
+  "sources": {
+    "tokens": [
+      "src/app/globals.css"
+    ],
+    "components": [],
+    "assets": [],
+    "instructions": [
+      "DESIGN.md",
+      "CLAUDE.md"
+    ]
+  },
+  "design": {
+    "colorMode": "light-and-dark",
+    "colors": {
+      "--color-framework": {
+        "value": "#000",
+        "source": "src/app/globals.css"
+      },
+      "--color-black": {
+        "value": "#000000",
+        "source": "src/app/globals.css"
+      },
+      "--color-white": {
+        "value": "#ffffff",
+        "source": "src/app/globals.css"
+      },
+      "--color-hero-accent": {
+        "value": "#4f46e5",
+        "source": "src/app/globals.css"
+      },
+      "--color-brand": {
+        "value": "#f50",
+        "source": "src/app/globals.css"
+      },
+      "--color-blue": {
+        "value": "#0052ff",
+        "source": "src/app/globals.css"
+      },
+      "--color-yellow": {
+        "value": "#cdea19",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-50": {
+        "value": "#f6f6f8",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-100": {
+        "value": "#eeeef1",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-200": {
+        "value": "#e3e4e8",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-300": {
+        "value": "#bbbdc9",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-400": {
+        "value": "#9499ad",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-500": {
+        "value": "#727892",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-600": {
+        "value": "#515870",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-700": {
+        "value": "#383d51",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-800": {
+        "value": "#252837",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-900": {
+        "value": "#1b1d27",
+        "source": "src/app/globals.css"
+      },
+      "--color-gray-950": {
+        "value": "#13141b",
+        "source": "src/app/globals.css"
+      }
+    },
+    "typography": {
+      "--font-display": {
+        "value": "var(--font-poppins), \"Poppins\", system-ui, sans-serif",
+        "source": "src/app/globals.css"
+      },
+      "--font-sans": {
+        "value": "var(--font-inter), \"Inter\", system-ui, sans-serif",
+        "source": "src/app/globals.css"
+      }
+    },
+    "spacing": {},
+    "radius": {},
+    "shadows": {
+      "--shadow-layer": {
+        "value": "0 35px 60px -15px rgba(0, 0, 0, 0.3)",
+        "source": "src/app/globals.css"
+      }
+    },
+    "motion": {
+      "--default-transition-duration": {
+        "value": "250ms",
+        "source": "src/app/globals.css"
+      }
+    },
+    "density": "unknown"
+  },
+  "components": {
+    "installed": [],
+    "preferredPrimitives": [],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [],
+    "avoid": []
+  },
+  "decisions": [],
+  "evidence": [
+    {
+      "fact": "design.colorMode:light-and-dark",
+      "source": "src/app/globals.css"
+    },
+    {
+      "fact": "design.tokens",
+      "source": "src/app/globals.css"
+    },
+    {
+      "fact": "project.instructions",
+      "source": "CLAUDE.md"
+    },
+    {
+      "fact": "project.instructions",
+      "source": "DESIGN.md"
+    },
+    {
+      "fact": "project.stack:nextjs",
+      "source": "package.json"
+    },
+    {
+      "fact": "project.stack:react",
+      "source": "package.json"
+    },
+    {
+      "fact": "project.stack:tailwind-v4",
+      "source": "package.json"
+    }
+  ],
+  "generatedAt": "2026-12-05T14:25:01.333Z"
+}

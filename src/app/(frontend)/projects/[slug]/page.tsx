@@ -41,8 +41,8 @@ export default async function Page({ params }: Props) {
   }
 
   return (
-    <main className="container mx-auto grid grid-cols-1 pt-16 md:pt-18 xl:pt-24 py-4 px-0 w-full min-h-dvh">
+    <div className="container mx-auto grid grid-cols-1 pt-24 md:pt-20 xl:pt-28 pb-12 px-4 sm:px-6 w-full min-h-dvh">
       <Project {...project} />
-    </main>
+    </div>
   );
 }
